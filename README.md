@@ -42,3 +42,6 @@ Funds donated via Open Collective will be used for compensating expenses related
 ## License
 
 [MIT](https://github.com/sveltejs/kit/blob/main/LICENSE)
+
+## Issue working on
+https://github.com/sveltejs/kit/issues/661
